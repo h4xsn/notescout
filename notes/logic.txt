@@ -1,0 +1,3 @@
+Binary uses powers of two. Group four bits from the right for each hexadecimal digit of an integer.
+
+An XOR gate outputs one when an odd number of inputs are one.
